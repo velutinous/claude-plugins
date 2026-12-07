@@ -1,0 +1,91 @@
+{
+  "name": "velutinous",
+  "description": "Luca's Claude Code plugins: hooks that keep Claude's work honest, and skills that audit a project before it ships. Every plugin is plain Node with zero dependencies.",
+  "owner": {
+    "name": "Luca",
+    "url": "https://github.com/velutinous"
+  },
+  "plugins": [
+    {
+      "name": "donegate",
+      "source": { "source": "github", "repo": "velutinous/donegate" },
+      "description": "Claude can't call a task done until your checks pass. A Stop hook runs your tests, lint and typecheck when Claude finishes a change, sends failures straight back, and catches skipped or deleted tests.",
+      "category": "quality",
+      "keywords": ["hooks", "stop-hook", "testing", "quality-gate"],
+      "homepage": "https://github.com/velutinous/donegate",
+      "license": "MIT"
+    },
+    {
+      "name": "testwatch",
+      "source": { "source": "github", "repo": "velutinous/testwatch" },
+      "description": "Runs a file's related test right after Claude edits it, and reports a failure back so Claude can fix it immediately. Supports node:test, Vitest, Jest, Mocha and pytest.",
+      "category": "quality",
+      "keywords": ["hooks", "testing", "tdd"],
+      "homepage": "https://github.com/velutinous/testwatch",
+      "license": "MIT"
+    },
+    {
+      "name": "autoformat",
+      "source": { "source": "github", "repo": "velutinous/autoformat" },
+      "description": "Formats each file right after Claude edits it, using the formatter your project already configures (Prettier, Ruff, Black, gofmt, rustfmt or a custom command).",
+      "category": "quality",
+      "keywords": ["hooks", "formatter", "code-style"],
+      "homepage": "https://github.com/velutinous/autoformat",
+      "license": "MIT"
+    },
+    {
+      "name": "secretsentry",
+      "source": { "source": "github", "repo": "velutinous/secretsentry" },
+      "description": "Blocks Claude from writing an API key, token or private key into a file. A PreToolUse hook scans each edit and denies it if it would leak a secret.",
+      "category": "security",
+      "keywords": ["hooks", "security", "secrets"],
+      "homepage": "https://github.com/velutinous/secretsentry",
+      "license": "MIT"
+    },
+    {
+      "name": "commitcraft",
+      "source": { "source": "github", "repo": "velutinous/commitcraft" },
+      "description": "Turns the staged git diff into an accurate Conventional Commit message (type, scope, breaking-change flag) and a matching PR description, grounded in what actually changed.",
+      "category": "git",
+      "keywords": ["skill", "git", "conventional-commits"],
+      "homepage": "https://github.com/velutinous/commitcraft",
+      "license": "MIT"
+    },
+    {
+      "name": "changelogger",
+      "source": { "source": "github", "repo": "velutinous/changelogger" },
+      "description": "Turns your git commits since the last release into a grouped, Keep a Changelog-style section (Added, Changed, Fixed, Breaking), ready for CHANGELOG.md or release notes.",
+      "category": "git",
+      "keywords": ["skill", "changelog", "release-notes"],
+      "homepage": "https://github.com/velutinous/changelogger",
+      "license": "MIT"
+    },
+    {
+      "name": "envcheck",
+      "source": { "source": "github", "repo": "velutinous/envcheck" },
+      "description": "Scans the code for every environment variable it reads and compares that to .env.example, flagging undocumented and stale variables, and can generate the example file.",
+      "category": "audit",
+      "keywords": ["skill", "env", "configuration"],
+      "homepage": "https://github.com/velutinous/envcheck",
+      "license": "MIT"
+    },
+    {
+      "name": "licensecheck",
+      "source": { "source": "github", "repo": "velutinous/licensecheck" },
+      "description": "Audits your dependencies' licenses for compatibility with your project's own license, and flags redistribution risk (GPL or AGPL in a permissive project, proprietary packages).",
+      "category": "audit",
+      "keywords": ["skill", "license", "compliance"],
+      "homepage": "https://github.com/velutinous/licensecheck",
+      "license": "MIT"
+    },
+    {
+      "name": "mdlink",
+      "source": { "source": "github", "repo": "velutinous/mdlink" },
+      "description": "Checks Markdown docs for broken links, dead #anchors, cross-file anchors and undefined references, with no network calls. Can also audit README completeness.",
+      "category": "audit",
+      "keywords": ["skill", "markdown", "links"],
+      "homepage": "https://github.com/velutinous/mdlink",
+      "license": "MIT"
+    }
+  ]
+}
