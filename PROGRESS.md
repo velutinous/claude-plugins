@@ -9,6 +9,7 @@ Keep one working marketplace for every Claude Code plugin under `velutinous`, so
 - 2026-12-07: catalogue created with nine plugins (donegate, testwatch, autoformat, secretsentry, commitcraft, changelogger, envcheck, licensecheck, mdlink), each as a `github` source pointing at its own repository.
 - 2026-12-07: catalogue rules and tests (`lib/catalogue.mjs`, `test/`), a network check that every listed repository resolves (`scripts/check-remote.mjs`), and an install check that drives the real Claude Code CLI (`scripts/install-all.mjs`).
 - 2026-12-07: CI runs all of the above on every push and weekly.
+- 2026-12-24: four plugins added (deadweight, upgradebench, rewindci, logsift), making thirteen. logsift is the first plugin that carries an MCP server (`.mcp.json` at its root). ctxline is linked from the README as a status line, not a plugin.
 
 ## Important decisions
 
