@@ -86,6 +86,42 @@
       "keywords": ["skill", "markdown", "links"],
       "homepage": "https://github.com/velutinous/mdlink",
       "license": "MIT"
+    },
+    {
+      "name": "deadweight",
+      "source": { "source": "github", "repo": "velutinous/deadweight" },
+      "description": "Finds the dead weight in a JavaScript or TypeScript project: files nothing imports, exports nothing uses, dependencies nothing requires, and imports missing from package.json.",
+      "category": "audit",
+      "keywords": ["skill", "unused", "dependencies"],
+      "homepage": "https://github.com/velutinous/deadweight",
+      "license": "MIT"
+    },
+    {
+      "name": "upgradebench",
+      "source": { "source": "github", "repo": "velutinous/upgradebench" },
+      "description": "Measures a Node.js app before and after a dependency upgrade: exact dependency diff, tests, end-to-end flows and timings, with a report and the command to repeat it.",
+      "category": "audit",
+      "keywords": ["skill", "dependencies", "benchmark"],
+      "homepage": "https://github.com/velutinous/upgradebench",
+      "license": "MIT"
+    },
+    {
+      "name": "rewindci",
+      "source": { "source": "github", "repo": "velutinous/rewindci" },
+      "description": "Rebuilds a failed GitHub Actions job on your machine from its run address and gives an honest verdict on whether the failure reproduced, before Claude tries to fix it.",
+      "category": "debugging",
+      "keywords": ["skill", "github-actions", "ci"],
+      "homepage": "https://github.com/velutinous/rewindci",
+      "license": "MIT"
+    },
+    {
+      "name": "logsift",
+      "source": { "source": "github", "repo": "velutinous/logsift" },
+      "description": "An MCP server that boils huge log files down to patterns, so Claude sees the top error templates, the bursts and what's new instead of megabytes of raw lines.",
+      "category": "debugging",
+      "keywords": ["mcp", "logs", "skill"],
+      "homepage": "https://github.com/velutinous/logsift",
+      "license": "MIT"
     }
   ]
 }

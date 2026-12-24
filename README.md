@@ -35,14 +35,18 @@ Claude reaches for these when the task calls for them, and each also has a slash
 | [envcheck](https://github.com/velutinous/envcheck) | Finds every environment variable the code reads and compares that to `.env.example`: undocumented ones, stale ones, and a generated example file. | `/plugin install envcheck@velutinous` |
 | [licensecheck](https://github.com/velutinous/licensecheck) | Audits dependency licenses against your project's own license and flags redistribution risk, such as GPL or AGPL inside a permissive project. | `/plugin install licensecheck@velutinous` |
 | [mdlink](https://github.com/velutinous/mdlink) | Checks Markdown docs for broken relative links, dead `#anchors` and undefined references, with no network calls. | `/plugin install mdlink@velutinous` |
+| [deadweight](https://github.com/velutinous/deadweight) | Finds files nothing imports, exports nothing uses, dependencies nothing requires, and imports missing from `package.json`, in a JavaScript or TypeScript project. | `/plugin install deadweight@velutinous` |
+| [upgradebench](https://github.com/velutinous/upgradebench) | Measures a Node.js app before and after a dependency upgrade: exact dependency diff, tests, end-to-end flows and timings, with a report you can repeat. | `/plugin install upgradebench@velutinous` |
+| [rewindci](https://github.com/velutinous/rewindci) | Rebuilds a failed GitHub Actions job on your machine from its run address and says whether the failure reproduced, before Claude tries to fix it. | `/plugin install rewindci@velutinous` |
+| [logsift](https://github.com/velutinous/logsift) | Boils huge log files down to patterns: the top error templates, the bursts and what's new. Comes with its own MCP server, so there is nothing else to add. | `/plugin install logsift@velutinous` |
 
 ## Slash commands
 
-A plugin's command is named after the plugin, then the command: `/donegate:donegate`, `/commitcraft:commit`, `/mdlink:mdlink`. Typing the short part after `/` finds it in the menu.
+A plugin's command is named after the plugin, then the command: `/donegate:donegate`, `/commitcraft:commit`, `/mdlink:mdlink`, `/rewindci:rewind`. Typing the short part after `/` finds it in the menu.
 
 ## MCP servers
 
-These are not plugins, so they are not in the marketplace. Each one is added with a single line and needs nothing installed beyond Node.
+These are not plugins, so they are not in the marketplace. Each one is added with a single line and needs nothing installed beyond Node. (logsift, above, is the exception: it is a plugin that carries its MCP server with it.)
 
 | Server | What it gives Claude | Add it |
 | --- | --- | --- |
@@ -51,6 +55,10 @@ These are not plugins, so they are not in the marketplace. Each one is added wit
 | [recall](https://github.com/velutinous/recall) | A persistent memory kept as plain Markdown files you can read and edit. | `claude mcp add recall -- npx -y github:velutinous/recall` |
 | [sitecheck-mcp](https://github.com/velutinous/sitecheck-mcp) | Website security scans and pre-launch build checks. | `claude mcp add sitecheck -- npx -y github:velutinous/sitecheck-mcp` |
 | [datapeek](https://github.com/velutinous/datapeek) | Queries over local CSV, JSON and JSONL files. | See its README |
+
+## Status line
+
+[ctxline](https://github.com/velutinous/ctxline) is a status line for Claude Code, not a plugin: context left, session cost, rate-limit pace, prompt-cache countdown and git state in one line. Install it with `npm install -g github:velutinous/ctxline`, then `ctxline setup --write`.
 
 ## Updating and removing
 
